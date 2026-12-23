@@ -9,7 +9,7 @@ Small projects (1–4 hours each), each focused on **one Angular concept** and *
 
 | # | Project | Level | Status |
 |---|---------|-------|--------|
-| 01 | Counter Pro | 🟢 Foundations | ⏳ |
+| 01 | [Counter Pro](./projects/01-counter-pro) | 🟢 Foundations | ✅ |
 
 ## 🛠️ Stack
 - Angular (latest): standalone, signals, zoneless
