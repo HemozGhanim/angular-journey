@@ -1,0 +1,15 @@
+
+<h3 class="title">History</h3>
+
+@if (entries().length) {
+  <ol class="list">
+    @for (entry of entries(); track entry.id) {
+      <li class="item">
+        <span class="badge" [attr.data-action]="entry.action">{{ labels[entry.action] }}</span>
+        <span class="change">{{ entry.from }} → {{ entry.to }}</span>
+      </li>
+    }
+  </ol>
+} @else {
+  <p class="empty">No changes yet.</p>
+}
